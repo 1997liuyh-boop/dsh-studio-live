@@ -25,10 +25,10 @@ This repository declares a DSH bundle at `package.json` → `dsh.bundle.patch`. 
 
 ```text
 github:1997liuyh-boop/dsh-studio-library#v0.1.3
-github:1997liuyh-boop/dsh-studio-live#v0.3.12
+github:1997liuyh-boop/dsh-studio-live#v0.3.13
 ```
 
-Confirm that the plugin manager lists `dsh-studio-live` version `0.3.12`, then open Live studio. The package requires compatible `dsh-worktable` `^0.6.0` and `dsh-studio-projects` `^0.5.0`, supplied by the control package.
+Confirm that the plugin manager lists `dsh-studio-live` version `0.3.13`, then open Live studio. The package requires compatible `dsh-worktable` `^0.6.0` and `dsh-studio-projects` `^0.5.0`, supplied by the control package.
 
 The default avatar is Whale Girl. Install the official Live2D runtime to enable blinking, breathing, and expressions; without it the studio displays a still image. See the [Live2D guide](LIVE2D.md).
 
